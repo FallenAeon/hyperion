@@ -1,6 +1,6 @@
-# 🚀 Server Espacio — Modpack
+# 🚀 Hyperion — Modpack
 
-Documentación oficial del modpack **Server Espacio** para jugar en servidor con amigos, enfocada en exploración espacial, automatización tecnológica, construcción de colonias, mazmorras/jefes y calidad de vida.
+Documentación oficial del modpack **Hyperion** para jugar en servidor con amigos, enfocada en exploración espacial, automatización tecnológica, construcción de colonias, mazmorras/jefes y calidad de vida.
 
 ## 📋 Información técnica
 
@@ -122,5 +122,5 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ## 📝 Historial de versiones (Changelog)
 
 ### `v1.0.0` — 2026-12-20
-- Versión inicial documentada del modpack **Server Espacio** (`1.20.1` Forge `47.1.106`).
+- Versión inicial documentada del modpack **Hyperion** (`1.20.1` Forge `47.1.106`).
 - Configuración aplicada para compatibilidad entre **Distant Horizons**, **Alex's Caves** y **Oculus / Complementary Reimagined**.
