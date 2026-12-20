@@ -21,12 +21,25 @@
 
 ---
 
-## 📥 Instalación rápida (Prism Launcher)
+## 📥 Instalación rápida
 
-1. Descarga `Hyperion-v1.0.0.zip` desde la sección de [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
-2. Abre **Prism Launcher** → **Añadir instancia (Add Instance)** → **Importar (Import)** y selecciona el `.zip`.
-3. Recomendado: asigna **6–8 GB de RAM** en los ajustes de la instancia.
+> **Requisito previo:** Necesitas **Java 17** ([Eclipse Adoptium Temurin 17 LTS](https://adoptium.net/temurin/releases/?version=17)). No uses Java 21 ni Java 25 con Minecraft 1.20.1.
+
+### En Prism Launcher *(Recomendado)*
+1. Descarga `Hyperion-v1.0.0.zip` o `Hyperion-v1.0.0-CurseForge.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+2. Abre **Prism Launcher** → **Añadir instancia** → **Importar** y selecciona el `.zip`.
+3. Asigna **6–8 GB de RAM** y asegúrate de tener seleccionado **Java 17** en los ajustes de la instancia.
 4. Inicia el juego y añade la IP del servidor en Multijugador.
+
+### En CurseForge App
+1. Descarga `Hyperion-v1.0.0-CurseForge.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+2. En **CurseForge App** → **Create Custom Profile** → **Import** y selecciona el `.zip`.
+3. Asigna **6–8 GB de RAM** y entra al servidor.
+
+### En PolyMC
+1. Descarga `Hyperion-v1.0.0-CurseForge.zip` (o `Hyperion-v1.0.0.zip`) e impórtalo en **PolyMC**.
+2. Si al abrir no carga NeoForge automáticamente: clic derecho en la instancia → **Editar instancia** → **Versión** → **Instalar NeoForge** (`47.1.106`).
+3. En **Ajustes → Java**, selecciona **Java 17** (Temurin 17) y asigna **6–8 GB de RAM**.
 
 ---
 
