@@ -101,19 +101,29 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Inventory Profiles Next** (`1.10.9`) — Ordenación y gestión avanzada de inventario.
 - **Mouse Tweaks** (`2.25.1`) — Arrastrar y mover ítems cómodamente con el ratón.
 - **TrashSlot** (`15.1.5`) — Papelera integrada en el inventario.
+- **AutoModpack** (`4.0.7`) — Sincronización automática de mods y configs desde el servidor.
+- **Lootr** (`0.7.35.94`) — Cofres de estructuras con loot individual para cada jugador.
+- **Controlling** (`12.0.2`) — Buscador de teclas en el menú de controles.
+- **Carry On** (`2.1.2.7`) — Mover cofres llenos o mobs con `Shift + clic derecho`.
+- **Nature's Compass** (`1.12.0`) & **Explorer's Compass** (`1.4.0`) — Brújulas para localizar biomas y estructuras.
+- **Crafting Tweaks** (`18.2.9`) — Botones rápidos para rotar, balancear y vaciar la mesa de crafteo.
 - **Polymorph** (`0.49.2`) — Permite elegir entre recetas cuando dos mods comparten el mismo crafteo.
 
-### 🖼️ Gráficos y Rendimiento (Cliente)
+### 🖼️ Gráficos y Rendimiento
 - **Distant Horizons** (`3.4.1`) — Renderizado de terreno lejano (LODs) sin sacrificar FPS.
 - **Embeddium** (`0.3.31`) — Optimización de rendimiento y FPS.
 - **Oculus** (`1.8.0`) — Soporte para shaders (compatible con Distant Horizons y Complementary Reimagined).
+- **FerriteCore** (`6.0.1`) — Reducción de consumo de RAM.
+- **ModernFix** (`5.28.14`) — Arranque más rápido y optimización general de memoria.
+- **Entity Culling** (`1.12.3`) *(solo cliente)* — Oculta entidades detrás de paredes para ganar FPS.
+- **Clumps** (`12.0.0.4`) — Agrupa orbes de experiencia para evitar lag.
 
 ---
 
 ## 🔧 Librerías y dependencias
 
 <details>
-<summary>Ver librerías y dependencias (18)</summary>
+<summary>Ver librerías y dependencias (19)</summary>
 
 - Architectury (`9.2.14`)
 - Balm (`7.3.44`)
@@ -131,6 +141,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - Moonlight (`2.16.39`)
 - Resourceful Config (`2.1.2`)
 - Resourceful Lib (`2.1.29`)
+- Searchables (`1.0.3`)
 - Sophisticated Core (`1.5.50.2543`)
 - YUNG's API (`4.0.6`)
 
@@ -139,6 +150,11 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ---
 
 ## 📝 Historial de versiones (Changelog)
+
+### `v1.1.0` *(en pruebas)* — 2026-12-20
+- Añadido **AutoModpack** (`4.0.7`) para actualización automática en clientes.
+- Añadidos mods de calidad de vida: **Lootr**, **Controlling**, **Carry On**, **Nature's Compass**, **Explorer's Compass** y **Crafting Tweaks**.
+- Añadidos mods de rendimiento: **FerriteCore**, **ModernFix**, **Entity Culling** (cliente) y **Clumps**.
 
 ### `v1.0.0` — 2026-12-20
 - Versión inicial documentada del modpack **Hyperion** (`1.20.1` Forge `47.1.106`).
