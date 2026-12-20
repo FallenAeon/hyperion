@@ -5,9 +5,18 @@ Documentación oficial del modpack **Hyperion** para jugar en servidor con amigo
 ## 📋 Información técnica
 
 - **Minecraft:** `1.20.1`
-- **Mod Loader:** Forge `47.1.106`
+- **Mod Loader:** NeoForge `47.1.106` (compatible con mods de Forge 1.20.1)
 - **Java:** `17`
 - **Shaders incluidos:** `ComplementaryReimagined_r5.10.1`
+
+---
+
+## 📥 Instalación rápida (Prism Launcher)
+
+1. Descarga `Hyperion-v1.0.0.zip` desde la sección de [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+2. Abre **Prism Launcher** → **Añadir instancia (Add Instance)** → **Importar (Import)** y selecciona el `.zip`.
+3. Recomendado: asigna **6–8 GB de RAM** en los ajustes de la instancia.
+4. Inicia el juego y añade la IP del servidor en Multijugador.
 
 ---
 
