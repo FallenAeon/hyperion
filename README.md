@@ -1,6 +1,20 @@
-# 🚀 Hyperion — Modpack
+<p align="center">
+  <img src="img/banner.jpeg" alt="Hyperion Banner" width="100%" />
+</p>
 
-Documentación oficial del modpack **Hyperion** para jugar en servidor con amigos, enfocada en exploración espacial, automatización tecnológica, construcción de colonias, mazmorras/jefes y calidad de vida.
+<p align="center">
+  <img src="img/logo.png" alt="Hyperion Logo" width="110" />
+</p>
+
+<h1 align="center">Hyperion — Modpack</h1>
+
+<p align="center">
+  Documentación oficial del modpack <strong>Hyperion</strong> para jugar en servidor con amigos: exploración espacial, automatización tecnológica, construcción de colonias, mazmorras/jefes y calidad de vida.
+</p>
+
+<p align="center">
+  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (Prism Launcher)</strong></a>
+</p>
 
 ## 📋 Información técnica
 
