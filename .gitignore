@@ -1,0 +1,29 @@
+# Empaquetados de modpack (se suben únicamente a GitHub Releases)
+*.zip
+*.mrpack
+
+# Datos sensibles / privados del servidor y cliente
+servers.dat
+servers.dat_old
+options.txt
+TrashSlotSaveState.json
+
+# Logs, crashes, capturas y cachés locales
+logs/
+crash-reports/
+screenshots/
+saves/
+Distant_Horizons_server_data/
+xaero/
+XaeroWaypoints*/
+blueprints/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Documentación interna (solo local)
+TODO.md
+WORKFLOW.md
+AGENTS.md
