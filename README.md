@@ -17,7 +17,7 @@
 - **Minecraft:** `1.20.1`
 - **Mod Loader:** NeoForge `47.1.106` (compatible con mods de Forge 1.20.1)
 - **Java:** `17`
-- **Shaders incluidos:** `ComplementaryReimagined_r5.10.1`
+- **Shaders incluidos:** `ComplementaryReimagined_r5.10.1` (estándar) y `MakeUp-UltraFast-9.6b` (opción ligera para GPUs modestas)
 
 ---
 
@@ -169,6 +169,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - Añadidos mods de calidad de vida: **Lootr**, **Controlling**, **Carry On**, **Nature's Compass**, **Explorer's Compass** y **Crafting Tweaks**.
 - Añadidos mods de rendimiento: **FerriteCore**, **ModernFix**, **Entity Culling** (cliente) y **Clumps**.
 - Actualizado **L_Ender's Cataclysm** a `3.31` (fix de compatibilidad con `lionfishapi 3.0`).
+- Añadido shader ligero **MakeUp - Ultra Fast** (`9.6b`) como alternativa para PCs con gráfica más modesta.
 
 ### `v1.0.0` — 2026-12-20
 - Versión inicial documentada del modpack **Hyperion** (`1.20.1` Forge `47.1.106`).
