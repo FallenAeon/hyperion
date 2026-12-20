@@ -2,10 +2,6 @@
   <img src="img/banner.jpeg" alt="Hyperion Banner" width="100%" />
 </p>
 
-<p align="center">
-  <img src="img/logo.png" alt="Hyperion Logo" width="110" />
-</p>
-
 <h1 align="center">Hyperion — Modpack</h1>
 
 <p align="center">
