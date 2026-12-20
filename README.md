@@ -84,7 +84,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 
 ### ⚔️ Mobs, Jefes y Combate
 - **Alex's Mobs** (`1.22.9`) — Más de 80 criaturas nuevas (reales y fantásticas).
-- **L_Ender's Cataclysm** (`2.58`) — Jefes épicos, mazmorras y equipamiento de endgame.
+- **L_Ender's Cataclysm** (`3.31`) — Jefes épicos, mazmorras y equipamiento de endgame.
 - **Progressive Bosses** (`4.2.1`) — Escala la dificultad del Wither y del Ender Dragon.
 - **Vic's Point Blank** (`2.2.0`) — Armas de fuego modernas y equipamiento táctico.
 
@@ -168,6 +168,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - Añadido **AutoModpack** (`4.0.7`) para actualización automática en clientes.
 - Añadidos mods de calidad de vida: **Lootr**, **Controlling**, **Carry On**, **Nature's Compass**, **Explorer's Compass** y **Crafting Tweaks**.
 - Añadidos mods de rendimiento: **FerriteCore**, **ModernFix**, **Entity Culling** (cliente) y **Clumps**.
+- Actualizado **L_Ender's Cataclysm** a `3.31` (fix de compatibilidad con `lionfishapi 3.0`).
 
 ### `v1.0.0` — 2026-12-20
 - Versión inicial documentada del modpack **Hyperion** (`1.20.1` Forge `47.1.106`).
