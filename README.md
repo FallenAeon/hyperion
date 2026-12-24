@@ -24,20 +24,21 @@
 ## 📥 Instalación rápida
 
 > **Requisito previo:** Necesitas **Java 17** ([Eclipse Adoptium Temurin 17 LTS](https://adoptium.net/temurin/releases/?version=17)). No uses Java 21 ni Java 25 con Minecraft 1.20.1.
+> **Actualizaciones automáticas:** Desde `v1.1.0`, el paquete incluye **AutoModpack**: al conectarte al servidor se descargan y actualizan los mods automáticamente, así que los jugadores nuevos solo necesitan importar el `.zip` una vez.
 
 ### En Prism Launcher *(Recomendado)*
-1. Descarga `Hyperion-v1.0.0.zip` o `Hyperion-v1.0.0-CurseForge.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+1. Descarga `Hyperion-v1.1.0.zip` o `Hyperion-v1.1.0-CurseForge.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
 2. Abre **Prism Launcher** → **Añadir instancia** → **Importar** y selecciona el `.zip`.
 3. Asigna **6–8 GB de RAM** y asegúrate de tener seleccionado **Java 17** en los ajustes de la instancia.
-4. Inicia el juego y añade la IP del servidor en Multijugador.
+4. Inicia el juego y añade la IP del servidor en Multijugador (al conectar, AutoModpack descargará los mods del servidor automáticamente).
 
 ### En CurseForge App
-1. Descarga `Hyperion-v1.0.0-CurseForge.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+1. Descarga `Hyperion-v1.1.0-CurseForge.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
 2. En **CurseForge App** → **Create Custom Profile** → **Import** y selecciona el `.zip`.
 3. Asigna **6–8 GB de RAM** y entra al servidor.
 
 ### En PolyMC
-1. Descarga `Hyperion-v1.0.0-CurseForge.zip` (o `Hyperion-v1.0.0.zip`) e impórtalo en **PolyMC**.
+1. Descarga `Hyperion-v1.1.0-CurseForge.zip` (o `Hyperion-v1.1.0.zip`) e impórtalo en **PolyMC**.
 2. Si al abrir no carga NeoForge automáticamente: clic derecho en la instancia → **Editar instancia** → **Versión** → **Instalar NeoForge** (`47.1.106`).
 3. En **Ajustes → Java**, selecciona **Java 17** (Temurin 17) y asigna **6–8 GB de RAM**.
 
@@ -111,7 +112,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Just Enough Items (JEI)** (`15.75.0.244`) — Buscador de recetas e ítems.
 - **Jade** (`11.13.4`) — Información del bloque o entidad a la que estás mirando.
 - **AppleSkin** (`2.5.1`) — Muestra saturación y valores nutricionales de la comida.
-- **Inventory Profiles Next** (`1.10.9`) — Ordenación y gestión avanzada de inventario.
+- **Inventory Sorter (Configurable)** (`23.1.9`) — Ordena el inventario o cofre que estás mirando con clic central (ruedecita del ratón).
 - **Mouse Tweaks** (`2.25.1`) — Arrastrar y mover ítems cómodamente con el ratón.
 - **TrashSlot** (`15.1.5`) — Papelera integrada en el inventario.
 - **AutoModpack** (`4.0.7`) — Sincronización automática de mods y configs desde el servidor.
@@ -121,8 +122,17 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Nature's Compass** (`1.12.0`) & **Explorer's Compass** (`1.4.0`) — Brújulas para localizar biomas y estructuras.
 - **Crafting Tweaks** (`18.2.9`) — Botones rápidos para rotar, balancear y vaciar la mesa de crafteo.
 - **Polymorph** (`0.49.2`) — Permite elegir entre recetas cuando dos mods comparten el mismo crafteo.
+- **FallingTree** (`4.3.6`) — Tala árboles enteros al cortar un tronco.
+- **Ore Excavation** (`1.13.170`) — Mina venas enteras de minerales manteniendo una tecla.
+- **Rapid Leaf Decay** (`2.0.3`) — Acelera la desaparición de hojas al talar árboles.
+- **Harvest with Ease** (`9.4.0`) — Cosecha y replanta cultivos con clic derecho.
+- **Jade Addons** (`5.5.1`) — Amplía *Jade* con información para *Create*, *Mekanism*, *AE2* y *Lootr*.
+- **Just Enough Resources (JER)** (`1.4.0.247`) *(solo cliente)* — Muestra alturas de generación de menas y drops en *JEI*.
+- **Enchantment Descriptions** (`17.1.21`) *(solo cliente)* — Añade la descripción de cada encantamiento en su tooltip.
+- **Zume** (`1.2.2`) *(solo cliente)* — Zoom suave estilo OptiFine configurable con tecla.
+- **Skin Restorer** (`2.11.1+1.20-forge`) *(solo servidor)* — Permite cambiar la skin dentro del juego con `/skin set mojang <nick>` o `/skin set web ...` (ideal para clientes no premium).
 
-### 🖼️ Gráficos y Rendimiento
+### 🖼️ Gráficos, Audio y Rendimiento
 - **Distant Horizons** (`3.4.1`) — Renderizado de terreno lejano (LODs) sin sacrificar FPS.
 - **Embeddium** (`0.3.31`) — Optimización de rendimiento y FPS.
 - **Oculus** (`1.8.0`) — Soporte para shaders (compatible con Distant Horizons y Complementary Reimagined).
@@ -130,25 +140,30 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **ModernFix** (`5.28.14`) — Arranque más rápido y optimización general de memoria.
 - **Entity Culling** (`1.12.3`) *(solo cliente)* — Oculta entidades detrás de paredes para ganar FPS.
 - **Clumps** (`12.0.0.4`) — Agrupa orbes de experiencia para evitar lag.
+- **AmbientSounds 6** (`6.4.1`) *(solo cliente)* — Sonido ambiental dinámico según el bioma, clima y cuevas.
+- **Sound Physics Remastered** (`1.5.1`) *(solo cliente)* — Eco y reverberación realista en cuevas y estructuras.
+- **Seamless Loading Screen** (`2.0.3+1.20.1`) *(solo cliente)* — Transición suave usando una captura de tu última ubicación al entrar al mundo o servidor.
 
 ---
 
 ## 🔧 Librerías y dependencias
 
 <details>
-<summary>Ver librerías y dependencias (19)</summary>
+<summary>Ver librerías y dependencias (21)</summary>
 
 - Architectury (`9.2.14`)
 - Balm (`7.3.44`)
 - BlockUI (`1.0.194`)
+- Bookshelf (`20.2.15`) *(solo cliente)*
 - Botarium (`2.3.4`)
 - Citadel (`2.6.3`)
 - Cloth Config (`11.1.165`)
+- Cobweb (`1.0.1`)
+- CreativeCore (`2.12.44`) *(solo cliente)*
 - Curios (`5.14.1`)
 - GeckoLib (`4.4.9`)
 - InsaneLib (`1.15.1`)
 - Kotlin for Forge (`4.13.0`)
-- libIPN (`4.0.2`)
 - LionfishAPI (`3.0`)
 - Mezz Config (`0.7.6`)
 - Moonlight (`2.16.39`)
@@ -164,9 +179,10 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 
 ## 📝 Historial de versiones (Changelog)
 
-### `v1.1.0` *(en pruebas)* — 2026-12-20
+### `v1.1.0` — 2026-12-24
 - Añadido **AutoModpack** (`4.0.7`) para actualización automática en clientes.
-- Añadidos mods de calidad de vida: **Lootr**, **Controlling**, **Carry On**, **Nature's Compass**, **Explorer's Compass** y **Crafting Tweaks**.
+- Añadidos mods de calidad de vida: **Lootr**, **Controlling**, **Carry On**, **Nature's Compass**, **Explorer's Compass**, **Crafting Tweaks**, **FallingTree**, **Ore Excavation**, **Rapid Leaf Decay**, **Harvest with Ease**, **Jade Addons**, **Just Enough Resources (JER)**, **Enchantment Descriptions**, **Inventory Sorter (Configurable)** (en sustitución de **Inventory Profiles Next**), **Zume** y **Skin Restorer**.
+- Añadidos mods de audio ambiental y transición *(solo cliente)*: **AmbientSounds 6**, **Sound Physics Remastered** y **Seamless Loading Screen**.
 - Añadidos mods de rendimiento: **FerriteCore**, **ModernFix**, **Entity Culling** (cliente) y **Clumps**.
 - Actualizado **L_Ender's Cataclysm** a `3.31` (fix de compatibilidad con `lionfishapi 3.0`).
 - Añadido shader ligero **MakeUp - Ultra Fast** (`9.6b`) como alternativa para PCs con gráfica más modesta.
