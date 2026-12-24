@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.1.0)</strong></a> ·
+  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.0)</strong></a> ·
   <a href="GUIDE.md"><strong>📖 Guía para empezar (GUIDE.md)</strong></a>
 </p>
 
@@ -19,6 +19,7 @@
 - **Mod Loader:** NeoForge `47.1.106` (compatible con mods de Forge 1.20.1)
 - **Java:** `17`
 - **Shaders incluidos:** `ComplementaryReimagined_r5.10.1` (estándar) y `MakeUp-UltraFast-9.6b` (opción ligera para GPUs modestas)
+- **Resource Packs incluidos (opcionales en `resourcepacks/`):** `Mandala's GUI - Dark mode` (`4.5`), `Icons` (`1.14`) y `Enhanced Boss Bars` (`1.6`)
 
 ---
 
@@ -28,13 +29,13 @@
 > **Actualizaciones automáticas:** Desde `v1.1.0`, el paquete incluye **AutoModpack**: al conectarte al servidor se descargan y actualizan los mods automáticamente, así que los jugadores nuevos solo necesitan importar el `.zip` una vez.
 
 ### En Prism Launcher *(Recomendado)*
-1. Descarga `Hyperion-v1.1.0.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+1. Descarga `Hyperion-v1.2.0.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
 2. Abre **Prism Launcher** → **Añadir instancia** → **Importar** y selecciona el `.zip`.
 3. Asigna **6–8 GB de RAM** y asegúrate de tener seleccionado **Java 17** en los ajustes de la instancia.
 4. Inicia el juego y añade la IP del servidor en Multijugador (al conectar, AutoModpack mantendrá actualizados los mods automáticamente).
 
 ### En PolyMC
-1. Descarga `Hyperion-v1.1.0.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
+1. Descarga `Hyperion-v1.2.0.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
 2. Si al abrir aparece una `X` roja en NeoForge: clic derecho en la instancia → **Editar instancia** → **Versión** → **Instalar NeoForge** (`47.1.106`).
 3. En **Ajustes → Java**, selecciona **Java 17** (Temurin 17) y asigna **6–8 GB de RAM**.
 
@@ -65,8 +66,9 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ### 🚀 Tecnología, Espacio y Automatización
 - **Ad Astra** (`1.15.21`) + **Ad Astra: Giselle Addon** (`6.20`) — Cohetes, exploración espacial, planetas y estaciones espaciales.
 - **Mekanism** (`10.4.16.80`) + **Mekanism Generators** (`10.4.16.80`) + **Mekanism Ad Astra Ores** (`1.1.0`) — Maquinaria avanzada, energía, reactores, jetpacks y procesamiento de minerales.
-- **Create** (`6.0.8`) — Ingeniería mecánica, engranajes, trenes y fábricas animadas.
-- **Applied Energistics 2 (AE2)** (`15.3.6`) — Almacenamiento digital y automatización de crafteos.
+- **Create** (`6.0.8`) + **Create: Crafts & Additions** (`1.3.3`) + **Create: Steam 'n' Rails** (`1.7.4`) — Ingeniería mecánica, electricidad FE, trenes y fábricas animadas.
+- **Applied Energistics 2 (AE2)** (`15.3.6`) + **Applied Mekanistics** (`1.4.3`) — Almacenamiento digital de ítems y gases/químicos de *Mekanism*, y automatización de crafteos.
+- **Functional Storage** (`1.2.14`) — Cajones de almacenamiento masivo con contador visual conectables a *AE2* y *Create*.
 
 ### 🌍 Exploración, Biomas y Estructuras
 - **Terralith** (`v2.5.4`) — Generación de mundo mejorada con decenas de biomas nuevos.
@@ -76,6 +78,10 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **YUNG's Better Strongholds** (`4.0.3`) — Fortalezas del End ampliadas y renovadas.
 - **YUNG's Better Nether Fortresses** (`2.0.6`) — Fortalezas del Nether rediseñadas.
 - **YUNG's Better End Island** (`2.0.6`) — Isla principal del End mejorada.
+- **When Dungeons Arise** (`2.1.58`) + **Seven Seas** (`1.0.2`) — Mazmorras monumentales, castillos, barcos voladores y galeones.
+- **Towns and Towers** (`1.12`) — Aldeas, torres y puestos integrados en biomas de *Terralith*.
+- **Structory** (`1.3.5`) + **Structory: Towers** (`1.0.7`) — Ruinas, torres medievales y cabañas de paisaje.
+- **Artifacts** (`9.5.20`) — Reliquias y accesorios con habilidades pasivas para *Curios*.
 - **Waystones** (`14.1.21`) — Obeliscos de teletransporte por el mundo.
 - **Fast Travel Waypoints** (`v1.4.1`) — Sistema adicional de puntos de viaje rápido.
 
@@ -98,7 +104,10 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
   - Macaw's Windows (`2.4.2`)
 - **Cozy Home** (`v1.1.1`) — Muebles y decoración acogedora.
 - **Supplementaries** (`3.1.45`) — Bloques decorativos y utilidades que encajan con el estilo vanilla.
-- **Farmer's Delight** (`1.3.4`) — Agricultura ampliada y sistema de cocina.
+- **Farmer's Delight** (`1.3.4`) + **Nether's Delight** (`4.0`) + **Ocean's Delight** (`1.0.2`) — Agricultura ampliada y sistema de cocina avanzada.
+- **Chipped** (`3.0.7`) — Cientos de variantes decorativas para bloques vanilla.
+- **Exposure** (`1.9.24`) — Cámaras de fotos in-game para revelar y colgar en marcos.
+- **Immersive Melodies** (`0.8.6`) — Instrumentos musicales para tocar juntos en el juego.
 
 ### 🎒 Utilidad y Calidad de Vida (QoL)
 - **Sophisticated Backpacks** (`3.26.27.2293`) & **Sophisticated Storage** (`1.5.31.2279`) — Mochilas y cofres mejorables con módulos.
@@ -127,6 +136,10 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Enchantment Descriptions** (`17.1.21`) *(solo cliente)* — Añade la descripción de cada encantamiento en su tooltip.
 - **Zume** (`1.2.2`) *(solo cliente)* — Zoom suave estilo OptiFine configurable con tecla.
 - **Skin Restorer** (`2.11.1+1.20-forge`) *(solo servidor)* — Permite cambiar la skin dentro del juego con `/skin set mojang <nick>` o `/skin set web ...` (ideal para clientes no premium).
+- **Open Parties and Claims** (`0.34.1`) — Equipos, protección de chunks y *chunk loading* integrado con *Xaero's World Map*.
+- **Spark** (`1.10.53`) *(solo servidor)* — Perfilador de rendimiento y TPS del servidor.
+- **Open Loader** (`19.0.5`) *(solo cliente)* — Activa automáticamente los packs de recursos de interfaz para todos los jugadores.
+- **Default Options** (`18.0.5`) *(solo cliente)* — Aplica controles estándar sin choques de teclas al iniciar.
 
 ### 🖼️ Gráficos, Audio y Rendimiento
 - **Distant Horizons** (`3.4.1`) — Renderizado de terreno lejano (LODs) sin sacrificar FPS.
@@ -145,9 +158,10 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ## 🔧 Librerías y dependencias
 
 <details>
-<summary>Ver librerías y dependencias (21)</summary>
+<summary>Ver librerías y dependencias (24)</summary>
 
 - Architectury (`9.2.14`)
+- Athena (`3.1.2`)
 - Balm (`7.3.44`)
 - BlockUI (`1.0.194`)
 - Bookshelf (`20.2.15`) *(solo cliente)*
@@ -156,6 +170,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - Cloth Config (`11.1.165`)
 - Cobweb (`1.0.1`)
 - CreativeCore (`2.12.44`) *(solo cliente)*
+- Cristel Lib (`1.1.6`)
 - Curios (`5.14.1`)
 - GeckoLib (`4.4.9`)
 - InsaneLib (`1.15.1`)
@@ -167,6 +182,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - Resourceful Lib (`2.1.29`)
 - Searchables (`1.0.3`)
 - Sophisticated Core (`1.5.50.2543`)
+- Titanium (`3.8.37`)
 - YUNG's API (`4.0.6`)
 
 </details>
@@ -174,6 +190,14 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ---
 
 ## 📝 Historial de versiones (Changelog)
+
+### `v1.2.0` — 2026-12-24
+- **Tecnología e Integración:** añadidos **Create: Crafts & Additions** (`1.3.3`), **Create: Steam 'n' Rails** (`1.7.4` C6), **Applied Mekanistics** (`1.4.3`) y **Functional Storage** (`1.2.14`).
+- **Aventura y Estructuras:** añadidos **Artifacts** (`9.5.20`), **When Dungeons Arise** (`2.1.58`) + **Seven Seas** (`1.0.2`), **Towns and Towers** (`1.12`) y **Structory** (`1.3.5`) + **Towers** (`1.0.7`).
+- **Construcción, Cocina y Social:** añadidos **Chipped** (`3.0.7`), **Nether's Delight** (`4.0`), **Ocean's Delight** (`1.0.2`), **Exposure** (`1.9.24`) e **Immersive Melodies** (`0.8.6`).
+- **Servidor y Administración:** añadidos **Open Parties and Claims** (`0.34.1`) y **Spark** (`1.10.53`, solo servidor).
+- **Resource Packs (cliente):** añadidos **Mandala's GUI - Dark mode** (`4.5`), **Icons** (`1.14`) y **Enhanced Boss Bars** (`1.6`), auto-activados mediante **Open Loader** (`19.0.5`) junto con controles limpios vía **Default Options** (`18.0.5`).
+- **Guías por Roles:** añadidas guías personalizadas en `docs/roles/` enlazadas desde `GUIDE.md` (*Ingenieros & Programa Espacial*, *Alcalde, Logística y Arquitectura* y *Exploración, Estructuras y Jefes*).
 
 ### `v1.1.0` — 2026-12-24
 - Añadido **AutoModpack** (`4.0.7`) para actualización automática en clientes.

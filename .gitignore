@@ -3,6 +3,8 @@
 *.mrpack
 
 # Datos sensibles / privados del servidor y cliente
+.env
+.env.*
 servers.dat
 servers.dat_old
 options.txt
