@@ -59,6 +59,14 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
    ```
    *(Evita que la niebla propia de Distant Horizons se acumule sobre la niebla atmosférica del shader.)*
 
+3. En `config/pointblank-common.toml`:
+   ```toml
+   pipScopesEnabled = false
+   customShadersEnabled = false
+   advancedIrisIntegrationEnabled = false
+   ```
+   *(Evita que las miras telescópicas PIP y los shaders propios de Vic's Point Blank corrompan el renderizado de Distant Horizons con Oculus activo.)*
+
 ---
 
 ## 📦 Lista de Mods
@@ -147,7 +155,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Default Options** (`18.0.5`) *(solo cliente)* — Aplica controles estándar sin choques de teclas al iniciar.
 
 ### 🖼️ Gráficos, Audio y Rendimiento
-- **Distant Horizons** (`3.4.1`) — Renderizado de terreno lejano (LODs) sin sacrificar FPS.
+- **Distant Horizons** (`3.5.0`) — Renderizado de terreno lejano (LODs) sin sacrificar FPS.
 - **Embeddium** (`0.3.31`) — Optimización de rendimiento y FPS.
 - **Oculus** (`1.8.0`) — Soporte para shaders (compatible con Distant Horizons y Complementary Reimagined).
 - **FerriteCore** (`6.0.1`) — Reducción de consumo de RAM.
@@ -205,7 +213,8 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 
 ### `v1.2.1` — 2026-12-25
 - **QoL e Inmersión:** añadidos **Traveler's Titles** (`4.0.2`), **Just Enough Effect Descriptions (JEED)** (`2.2.6`), **Chat Heads** (`0.15.7`) y **Pickup Notifier** (`8.0.0`, con **Puzzles Lib** `8.1.36`) *(solo cliente)*, más **Just Enough Breeding (JEB)** (`2.5.0`).
-- **Rendimiento y Estabilidad:** añadidos **ImmediatelyFast** (`1.5.6`) *(solo cliente)*, **FastWorkbench** (`8.0.4`) + **FastFurnace** (`8.0.2`) *(con **Placebo** `8.6.3`)*, y **Radium Reforged** (`0.12.4`), **AI Improvements** (`0.5.2`), **ServerCore** (`1.5.2`) y **NetherPortalFix** (`13.0.1`) *(solo servidor)*.
+- **Rendimiento y Estabilidad:** añadidos **ImmediatelyFast** (`1.5.6`) *(solo cliente)*, **FastWorkbench** (`8.0.4`) + **FastFurnace** (`8.0.2`) *(con **Placebo** `8.6.3`)*, y **Radium Reforged** (`0.12.4`), **AI Improvements** (`0.5.2`), **ServerCore** (`1.5.2`) y **NetherPortalFix** (`13.0.1`) *(solo servidor)*. Actualizado **Distant Horizons** a `3.5.0`.
+- **Compatibilidad visual:** desactivadas las miras PIP y shaders propios en `pointblank-common.toml` (`pipScopesEnabled = false`, `customShadersEnabled = false`, `advancedIrisIntegrationEnabled = false`) para evitar corrupción visual con *Oculus* + *Distant Horizons*.
 - **Limpieza:** eliminado **Fast Travel Waypoints** (`v1.4.1`) para dejar únicamente **Waystones** como sistema de teletransporte.
 
 ### `v1.2.0` — 2026-12-24
