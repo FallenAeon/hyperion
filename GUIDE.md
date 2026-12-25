@@ -5,7 +5,7 @@
 <h1 align="center">📖 Guía para empezar — Hyperion v1.2.1</h1>
 
 <p align="center">
-  Todo lo que necesitas saber en tus primeros 10 minutos en el servidor, los controles de Calidad de Vida y las guías personalizadas por <strong>Roles</strong> para avanzar en equipo.
+  Todo lo que necesitas saber en tus primeros minutos en el servidor, los controles de Calidad de Vida y los **5 Roadmaps de progresión** con checklists paso a paso.
 </p>
 
 <p align="center">
@@ -48,32 +48,44 @@ Si juegas con cuenta no premium o quieres cambiar de aspecto, escribe en el chat
 > - **Si mueres (Corail Tombstone):** Tus objetos quedan en una **tumba** con una llave que apunta hacia ella.
 > - **Shaders:** Usa `ComplementaryReimagined_r5.10.1` o `MakeUp-UltraFast-9.6b` (ligero). **No pulses `K`** en caliente para apagar/encender shaders.
 
+### ✅ Checklist de tu Primera Hora
+- [ ] Ponerse skin con `/skin set mojang <nick>` *(si usas cuenta no premium)*.
+- [ ] Abrir el mapa (`M`), crear o unirte a una **Party** y claimear los chunks de tu base.
+- [ ] Craftear una mochila (**Sophisticated Backpacks**, tecla `B`) y añadirle mejoras iniciales.
+- [ ] Colocar y nombrar una **Waystone** en tu base principal.
+- [ ] Craftear **Nature's Compass** / **Explorer's Compass** cuando quieras buscar biomas o estructuras.
+
 ---
 
-## 2. 🎭 Elige tu Rol (y cómo convergen en equipo)
+## 2. 🗺️ Roadmaps de Progresión (elige o combina rutas)
 
-En **Hyperion** cada jugador puede centrarse en su propia guía y todos los caminos se conectan para potenciar al grupo:
+No hay límites de jugadores por ruta: cada persona puede centrarse en un roadmap o mezclar varios a su ritmo. Todos incluyen **checkboxes paso a paso** y se conectan entre sí:
 
-| Rol | Jugadores | Enfoque principal | Guía detallada |
-| :--- | :---: | :--- | :--- |
-| **⚙️ Ingenieros & Programa Espacial** | 2 | *Create + Trenes → Mekanism + AE2 → Ad Astra (Luna/Marte)* | **[Abrir guía de Ingenieros →](docs/roles/ingenieros-espacio.md)** |
-| **🏘️ Alcalde, Logística y Arquitectura** | 1 | *MineColonies + Cocina con buffs + Chipped/Macaw's + Fotos* | **[Abrir guía de Alcalde →](docs/roles/alcalde-arquitecto.md)** |
-| **⚔️ Exploración, Estructuras y Jefes** | Todos (en grupo) | *Artifacts + Dungeons Arise + Alex's Caves + Point Blank + Cataclysm* | **[Abrir guía de Exploración →](docs/roles/explorador-jefes.md)** |
+| Roadmap | Enfoque principal | Guía con checklist |
+| :--- | :--- | :--- |
+| **⚙️ Ingeniería Mecánica y Trenes** | *Create + Crafts & Additions + Steam 'n' Rails + Functional Storage* | **[Abrir Roadmap →](docs/roadmaps/create-trenes.md)** |
+| **⚡ Alta Tecnología, Energía y Espacio** | *Mekanism + AE2 + Applied Mekanistics + Ad Astra (planetas)* | **[Abrir Roadmap →](docs/roadmaps/energia-espacio.md)** |
+| **🏘️ Colonia, Cocina y Arquitectura** | *MineColonies + Delight + Chipped + Macaw's + Exposure/Música* | **[Abrir Roadmap →](docs/roadmaps/colonia-arquitectura.md)** |
+| **🧭 Exploración, Biomas y Cuevas** | *Terralith + Waystones + Artifacts + 6 Cuevas de Alex's + Mobs* | **[Abrir Roadmap →](docs/roadmaps/exploracion-cuevas.md)** |
+| **⚔️ Mazmorras, Arsenal y Jefes** | *Point Blank + Dungeons Arise + YUNG's + 7 Jefes de Cataclysm* | **[Abrir Roadmap →](docs/roadmaps/mazmorras-jefes.md)** |
 
-### 🔗 Mapa de convergencia entre roles
+### 🔗 Mapa de convergencia entre rutas
 
 ```mermaid
 flowchart LR
-    Ing["⚙️ 2 Ingenieros (Create -> Mekanism -> Ad Astra)"]
-    Alc["🏘️ 1 Alcalde (MineColonies -> Cocina -> Arquitectura)"]
-    Exp["⚔️ Grupo: Exploración y Jefes (Dungeons Arise -> Cataclysm)"]
+    Cre["⚙️ Create y Trenes"]
+    Ene["⚡ Energía, AE2 y Espacio"]
+    Col["🏘️ Colonia y Arquitectura"]
+    Exp["🧭 Exploración y Cuevas"]
+    Jef["⚔️ Mazmorras y Jefes"]
 
-    Ing -- "Vías de tren, energía FE y Jetpacks" --> Alc
-    Ing -- "Armaduras, baterías y AE2 portátil" --> Exp
-    Alc -- "Comida con buffs y base protegida" --> Ing
-    Alc -- "Banquetes de raid y museo Exposure" --> Exp
-    Exp -- "Minerales raros y loot espacial/tech" --> Ing
-    Exp -- "Bloques raros, mobs exóticos y fotos" --> Alc
+    Cre -- "Cajones y motores FE/SU" --> Ene
+    Cre -- "Vías de tren y suministros" --> Col
+    Ene -- "Jetpacks y MekaSuit" --> Jef
+    Col -- "Comida con buffs" --> Exp
+    Col -- "Banquetes y museo Exposure" --> Jef
+    Exp -- "Minerales raros y uranio" --> Ene
+    Exp -- "Waystones y reliquias" --> Jef
 ```
 
 ---
