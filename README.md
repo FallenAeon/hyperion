@@ -161,7 +161,6 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **FerriteCore** (`6.0.1`) — Reducción de consumo de RAM.
 - **ModernFix** (`5.28.14`) — Arranque más rápido y optimización general de memoria.
 - **Entity Culling** (`1.12.3`) *(solo cliente)* — Oculta entidades detrás de paredes para ganar FPS.
-- **ImmediatelyFast** (`1.5.6`) *(solo cliente)* — Optimiza el renderizado inmediato de HUD, texto, cofres y entidades.
 - **Clumps** (`12.0.0.4`) — Agrupa orbes de experiencia para evitar lag.
 - **FastWorkbench** (`8.0.4`) & **FastFurnace** (`8.0.2`) — Reducen lag al craftear y fundir en masa.
 - **Radium Reforged** (`0.12.4`) *(solo servidor)* — Optimiza física, carga de chunks y ticks del servidor (port de *Lithium*).
@@ -213,7 +212,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 
 ### `v1.2.1` — 2026-12-25
 - **QoL e Inmersión:** añadidos **Traveler's Titles** (`4.0.2`), **Just Enough Effect Descriptions (JEED)** (`2.2.6`), **Chat Heads** (`0.15.7`) y **Pickup Notifier** (`8.0.0`, con **Puzzles Lib** `8.1.36`) *(solo cliente)*, más **Just Enough Breeding (JEB)** (`2.5.0`).
-- **Rendimiento y Estabilidad:** añadidos **ImmediatelyFast** (`1.5.6`) *(solo cliente)*, **FastWorkbench** (`8.0.4`) + **FastFurnace** (`8.0.2`) *(con **Placebo** `8.6.3`)*, y **Radium Reforged** (`0.12.4`), **AI Improvements** (`0.5.2`), **ServerCore** (`1.5.2`) y **NetherPortalFix** (`13.0.1`) *(solo servidor)*. Actualizado **Distant Horizons** a `3.5.0`.
+- **Rendimiento y Estabilidad:** añadidos **FastWorkbench** (`8.0.4`) + **FastFurnace** (`8.0.2`) *(con **Placebo** `8.6.3`)*, y **Radium Reforged** (`0.12.4`), **AI Improvements** (`0.5.2`), **ServerCore** (`1.5.2`) y **NetherPortalFix** (`13.0.1`) *(solo servidor)*. Actualizado **Distant Horizons** a `3.5.0`.
 - **Compatibilidad visual:** desactivadas las miras PIP y shaders propios en `pointblank-common.toml` (`pipScopesEnabled = false`, `customShadersEnabled = false`, `advancedIrisIntegrationEnabled = false`) para evitar corrupción visual con *Oculus* + *Distant Horizons*.
 - **Limpieza:** eliminado **Fast Travel Waypoints** (`v1.4.1`) para dejar únicamente **Waystones** como sistema de teletransporte.
 
