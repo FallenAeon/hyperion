@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.0)</strong></a> ·
+  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.1)</strong></a> ·
   <a href="GUIDE.md"><strong>📖 Guía para empezar (GUIDE.md)</strong></a>
 </p>
 
@@ -29,13 +29,13 @@
 > **Actualizaciones automáticas:** Desde `v1.1.0`, el paquete incluye **AutoModpack**: al conectarte al servidor se descargan y actualizan los mods automáticamente, así que los jugadores nuevos solo necesitan importar el `.zip` una vez.
 
 ### En Prism Launcher *(Recomendado)*
-1. Descarga `Hyperion-v1.2.0.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+1. Descarga `Hyperion-v1.2.1.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
 2. Abre **Prism Launcher** → **Añadir instancia** → **Importar** y selecciona el `.zip`.
 3. Asigna **6–8 GB de RAM** y asegúrate de tener seleccionado **Java 17** en los ajustes de la instancia.
 4. Inicia el juego y añade la IP del servidor en Multijugador (al conectar, AutoModpack mantendrá actualizados los mods automáticamente).
 
 ### En PolyMC
-1. Descarga `Hyperion-v1.2.0.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
+1. Descarga `Hyperion-v1.2.1.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
 2. Si al abrir aparece una `X` roja en NeoForge: clic derecho en la instancia → **Editar instancia** → **Versión** → **Instalar NeoForge** (`47.1.106`).
 3. En **Ajustes → Java**, selecciona **Java 17** (Temurin 17) y asigna **6–8 GB de RAM**.
 
@@ -83,7 +83,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Structory** (`1.3.5`) + **Structory: Towers** (`1.0.7`) — Ruinas, torres medievales y cabañas de paisaje.
 - **Artifacts** (`9.5.20`) — Reliquias y accesorios con habilidades pasivas para *Curios*.
 - **Waystones** (`14.1.21`) — Obeliscos de teletransporte por el mundo.
-- **Fast Travel Waypoints** (`v1.4.1`) — Sistema adicional de puntos de viaje rápido.
+- **Traveler's Titles** (`4.0.2`) *(solo cliente)* — Muestra el nombre del bioma y dimensión al entrar.
 
 ### ⚔️ Mobs, Jefes y Combate
 - **Alex's Mobs** (`1.22.9`) — Más de 80 criaturas nuevas (reales y fantásticas).
@@ -133,7 +133,12 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Harvest with Ease** (`9.4.0`) — Cosecha y replanta cultivos con clic derecho.
 - **Jade Addons** (`5.5.1`) — Amplía *Jade* con información para *Create*, *Mekanism*, *AE2* y *Lootr*.
 - **Just Enough Resources (JER)** (`1.4.0.247`) *(solo cliente)* — Muestra alturas de generación de menas y drops en *JEI*.
+- **Just Enough Effect Descriptions (JEED)** (`2.2.6`) *(solo cliente)* — Muestra en *JEI* la descripción y origen de efectos de pociones y comidas.
+- **Just Enough Breeding (JEB)** (`2.5.0`) — Muestra en *JEI* con qué se alimenta, cría y domestica cada criatura.
 - **Enchantment Descriptions** (`17.1.21`) *(solo cliente)* — Añade la descripción de cada encantamiento en su tooltip.
+- **Chat Heads** (`0.15.7`) *(solo cliente)* — Muestra la cabeza de cada jugador junto a sus mensajes en el chat.
+- **Pickup Notifier** (`8.0.0`) *(solo cliente)* — Muestra discretamente qué ítems y en qué cantidad acabas de recoger.
+- **NetherPortalFix** (`13.0.1`) *(solo servidor)* — Evita que al volver del Nether salgas por el portal de otro jugador.
 - **Zume** (`1.2.2`) *(solo cliente)* — Zoom suave estilo OptiFine configurable con tecla.
 - **Skin Restorer** (`2.11.1+1.20-forge`) *(solo servidor)* — Permite cambiar la skin dentro del juego con `/skin set mojang <nick>` o `/skin set web ...` (ideal para clientes no premium).
 - **Open Parties and Claims** (`0.34.1`) — Equipos, protección de chunks y *chunk loading* integrado con *Xaero's World Map*.
@@ -148,7 +153,12 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **FerriteCore** (`6.0.1`) — Reducción de consumo de RAM.
 - **ModernFix** (`5.28.14`) — Arranque más rápido y optimización general de memoria.
 - **Entity Culling** (`1.12.3`) *(solo cliente)* — Oculta entidades detrás de paredes para ganar FPS.
+- **ImmediatelyFast** (`1.5.6`) *(solo cliente)* — Optimiza el renderizado inmediato de HUD, texto, cofres y entidades.
 - **Clumps** (`12.0.0.4`) — Agrupa orbes de experiencia para evitar lag.
+- **FastWorkbench** (`8.0.4`) & **FastFurnace** (`8.0.2`) — Reducen lag al craftear y fundir en masa.
+- **Radium Reforged** (`0.12.4`) *(solo servidor)* — Optimiza física, carga de chunks y ticks del servidor (port de *Lithium*).
+- **AI Improvements** (`0.5.2`) *(solo servidor)* — Reduce el uso de CPU de la IA de mobs en el servidor.
+- **ServerCore** (`1.5.2`) *(solo servidor)* — Ajustes finos de TPS y activación de entidades en el servidor.
 - **AmbientSounds 6** (`6.4.1`) *(solo cliente)* — Sonido ambiental dinámico según el bioma, clima y cuevas.
 - **Sound Physics Remastered** (`1.5.1`) *(solo cliente)* — Eco y reverberación realista en cuevas y estructuras.
 - **Seamless Loading Screen** (`2.0.3+1.20.1`) *(solo cliente)* — Transición suave usando una captura de tu última ubicación al entrar al mundo o servidor.
@@ -158,7 +168,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ## 🔧 Librerías y dependencias
 
 <details>
-<summary>Ver librerías y dependencias (24)</summary>
+<summary>Ver librerías y dependencias (26)</summary>
 
 - Architectury (`9.2.14`)
 - Athena (`3.1.2`)
@@ -178,6 +188,8 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - LionfishAPI (`3.0`)
 - Mezz Config (`0.7.6`)
 - Moonlight (`2.16.39`)
+- Placebo (`8.6.3`)
+- Puzzles Lib (`8.1.36`) *(solo cliente)*
 - Resourceful Config (`2.1.2`)
 - Resourceful Lib (`2.1.29`)
 - Searchables (`1.0.3`)
@@ -190,6 +202,11 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ---
 
 ## 📝 Historial de versiones (Changelog)
+
+### `v1.2.1` — 2026-12-25
+- **QoL e Inmersión:** añadidos **Traveler's Titles** (`4.0.2`), **Just Enough Effect Descriptions (JEED)** (`2.2.6`), **Chat Heads** (`0.15.7`) y **Pickup Notifier** (`8.0.0`, con **Puzzles Lib** `8.1.36`) *(solo cliente)*, más **Just Enough Breeding (JEB)** (`2.5.0`).
+- **Rendimiento y Estabilidad:** añadidos **ImmediatelyFast** (`1.5.6`) *(solo cliente)*, **FastWorkbench** (`8.0.4`) + **FastFurnace** (`8.0.2`) *(con **Placebo** `8.6.3`)*, y **Radium Reforged** (`0.12.4`), **AI Improvements** (`0.5.2`), **ServerCore** (`1.5.2`) y **NetherPortalFix** (`13.0.1`) *(solo servidor)*.
+- **Limpieza:** eliminado **Fast Travel Waypoints** (`v1.4.1`) para dejar únicamente **Waystones** como sistema de teletransporte.
 
 ### `v1.2.0` — 2026-12-24
 - **Tecnología e Integración:** añadidos **Create: Crafts & Additions** (`1.3.3`), **Create: Steam 'n' Rails** (`1.7.4` C6), **Applied Mekanistics** (`1.4.3`) y **Functional Storage** (`1.2.14`).

@@ -2,7 +2,7 @@
   <img src="img/banner.jpeg" alt="Hyperion Banner" width="100%" />
 </p>
 
-<h1 align="center">📖 Guía para empezar — Hyperion v1.2.0</h1>
+<h1 align="center">📖 Guía para empezar — Hyperion v1.2.1</h1>
 
 <p align="center">
   Todo lo que necesitas saber en tus primeros 10 minutos en el servidor, los controles de Calidad de Vida y las guías personalizadas por <strong>Roles</strong> para avanzar en equipo.
@@ -34,7 +34,7 @@ Si juegas con cuenta no premium o quieres cambiar de aspecto, escribe en el chat
 | **Ordenar inventario o cofre** | Pon el cursor encima y pulsa **clic central (ruedecita)** | **Inventory Sorter** |
 | **Mover cofres llenos o mobs** | `Shift + clic derecho` con las **manos vacías** | **Carry On** |
 | **Cosechar y replantar rápido** | **Clic derecho** sobre cualquier cultivo maduro | **Harvest with Ease** |
-| **Ver crafteos, alturas `Y` y drops** | En **JEI**, pulsa **`R`** (recetas / *World Gen*) o **`U`** (usos) | **JEI** + **JER** |
+| **Ver crafteos, alturas `Y`, drops, efectos y cría** | En **JEI**, pulsa **`R`** (recetas / *World Gen*) o **`U`** (usos) | **JEI** + **JER** + **JEED** + **JEB** |
 | **Ver qué hace un encantamiento** | Pasa el ratón por encima de un libro o ítem encantado | **Enchantment Descriptions** |
 | **Hacer zoom** | Mantén la tecla de zoom *(configurable en Controles)* | **Zume** |
 | **Elegir entre recetas repetidas** | Pulsa el icono de flechas sobre la mesa de crafteo | **Polymorph** |
