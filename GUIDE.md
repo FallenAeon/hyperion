@@ -50,6 +50,7 @@ Si juegas con cuenta no premium o quieres cambiar de aspecto, escribe en el chat
 
 ### ✅ Checklist de tu Primera Hora
 - [ ] Ponerse skin con `/skin set mojang <nick>` *(si usas cuenta no premium)*.
+- [ ] *(Si ya habías entrado en una versión anterior)* Abrir **Opciones → Controles → Asignación de teclas → Restablecer todas (`Reset Keys`)** una vez para aplicar los controles estándar sin perder tus ajustes gráficos/audio.
 - [ ] Abrir el mapa (`M`), crear o unirte a una **Party** y claimear los chunks de tu base.
 - [ ] Craftear una mochila (**Sophisticated Backpacks**, tecla `B`) y añadirle mejoras iniciales.
 - [ ] Colocar y nombrar una **Waystone** en tu base principal.
