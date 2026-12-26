@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.1)</strong></a> ·
+  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.2)</strong></a> ·
   <a href="GUIDE.md"><strong>📖 Guía para empezar (GUIDE.md)</strong></a>
 </p>
 
@@ -29,13 +29,13 @@
 > **Actualizaciones automáticas:** Desde `v1.1.0`, el paquete incluye **AutoModpack**: al conectarte al servidor se descargan y actualizan los mods automáticamente, así que los jugadores nuevos solo necesitan importar el `.zip` una vez.
 
 ### En Prism Launcher *(Recomendado)*
-1. Descarga `Hyperion-v1.2.1.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+1. Descarga `Hyperion-v1.2.2.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
 2. Abre **Prism Launcher** → **Añadir instancia** → **Importar** y selecciona el `.zip`.
 3. Asigna **6–8 GB de RAM** y asegúrate de tener seleccionado **Java 17** en los ajustes de la instancia.
 4. Inicia el juego y añade la IP del servidor en Multijugador (al conectar, AutoModpack mantendrá actualizados los mods automáticamente).
 
 ### En PolyMC
-1. Descarga `Hyperion-v1.2.1.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
+1. Descarga `Hyperion-v1.2.2.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
 2. Si al abrir aparece una `X` roja en NeoForge: clic derecho en la instancia → **Editar instancia** → **Versión** → **Instalar NeoForge** (`47.1.106`).
 3. En **Ajustes → Java**, selecciona **Java 17** (Temurin 17) y asigna **6–8 GB de RAM**.
 
@@ -95,6 +95,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 
 ### ⚔️ Mobs, Jefes y Combate
 - **Alex's Mobs** (`1.22.9`) — Más de 80 criaturas nuevas (reales y fantásticas).
+- **Icy's Better Horses** (`2.1.8`) — 15 razas reales de caballos (Árabe, Andaluz, etc.), vínculo, entrenamiento, rueda de comandos, equipamiento y carros.
 - **L_Ender's Cataclysm** (`3.31`) — Jefes épicos, mazmorras y equipamiento de endgame.
 - **Progressive Bosses** (`4.2.1`) — Escala la dificultad del Wither y del Ender Dragon.
 - **Vic's Point Blank** (`2.2.0`) — Armas de fuego modernas y equipamiento táctico.
@@ -120,6 +121,8 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ### 🎒 Utilidad y Calidad de Vida (QoL)
 - **Sophisticated Backpacks** (`3.26.27.2293`) & **Sophisticated Storage** (`1.5.31.2279`) — Mochilas y cofres mejorables con módulos.
 - **Corail Tombstone** (`9.0.10`) — Tumbas al morir (para no perder tus cosas) y sistema de magia/pergaminos.
+- **PlayerRevive** (`2.0.31`) — Permite revivir a compañeros caídos antes de morir (compatible con *Corail Tombstone*).
+- **Emotecraft** (`2.2.7-b.build.50`) — Emotes y bailes visibles para todos los jugadores en multijugador (tecla `V`).
 - **Comforts** (`6.4.0`) — Sacos de dormir (sin cambiar punto de spawn) y hamacas.
 - **Xaero's Minimap** (`26.6.0`) & **Xaero's World Map** (`1.47.0`) — Minimapa y mapa completo del mundo.
 - **Just Enough Items (JEI)** (`15.75.0.244`) — Buscador de recetas e ítems.
@@ -175,7 +178,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ## 🔧 Librerías y dependencias
 
 <details>
-<summary>Ver librerías y dependencias (26)</summary>
+<summary>Ver librerías y dependencias (28)</summary>
 
 - Architectury (`9.2.14`)
 - Athena (`3.1.2`)
@@ -186,16 +189,18 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - Citadel (`2.6.3`)
 - Cloth Config (`11.1.165`)
 - Cobweb (`1.0.1`)
-- CreativeCore (`2.12.44`) *(solo cliente)*
+- CreativeCore (`2.12.44`)
 - Cristel Lib (`1.1.6`)
 - Curios (`5.14.1`)
-- GeckoLib (`4.4.9`)
+- GeckoLib (`4.8.6`)
 - InsaneLib (`1.15.1`)
 - Kotlin for Forge (`4.13.0`)
 - LionfishAPI (`3.0`)
 - Mezz Config (`0.7.6`)
 - Moonlight (`2.16.39`)
+- Patchouli (`1.20.1-85`)
 - Placebo (`8.6.3`)
+- playerAnimator (`1.0.2-rc1`)
 - Puzzles Lib (`8.1.36`) *(solo cliente)*
 - Resourceful Config (`2.1.2`)
 - Resourceful Lib (`2.1.29`)
@@ -209,6 +214,10 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ---
 
 ## 📝 Historial de versiones (Changelog)
+
+### `v1.2.2` — 2026-12-26
+- **Monturas, Supervivencia y Social:** añadidos **Icy's Better Horses** (`2.1.8`, con **Patchouli** `1.20.1-85` y **GeckoLib** actualizado a `4.8.6`), **PlayerRevive** (`2.0.31`) y **Emotecraft** (`2.2.7-b.build.50`, con **playerAnimator** `1.0.2-rc1`).
+- **AutoModpack y Controles:** movido **CreativeCore** (`2.12.44`) a `mods/` de servidor + cliente para dar soporte a *PlayerRevive*, y preasignada la rueda de emotes de *Emotecraft* a **`V`** en `defaultoptions/keybindings.txt` (evitando choque con `B` de *Sophisticated Backpacks*).
 
 ### `v1.2.1` — 2026-12-25
 - **QoL e Inmersión:** añadidos **Traveler's Titles** (`4.0.2`), **Just Enough Effect Descriptions (JEED)** (`2.2.6`), **Chat Heads** (`0.15.7`) y **Pickup Notifier** (`8.0.0`, con **Puzzles Lib** `8.1.36`) *(solo cliente)*, más **Just Enough Breeding (JEB)** (`2.5.0`).
