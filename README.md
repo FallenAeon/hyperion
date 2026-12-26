@@ -123,6 +123,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Corail Tombstone** (`9.0.10`) — Tumbas al morir (para no perder tus cosas) y sistema de magia/pergaminos.
 - **PlayerRevive** (`2.0.31`) — Permite revivir a compañeros caídos antes de morir (compatible con *Corail Tombstone*).
 - **Emotecraft** (`2.2.7-b.build.50`) — Emotes y bailes visibles para todos los jugadores en multijugador (tecla `V`).
+- **Ping Wheel** (`1.13.1`) — Marca ubicaciones, bloques o enemigos en pantalla para todo el grupo (botón lateral del ratón `Mouse 4`).
 - **Comforts** (`6.4.0`) — Sacos de dormir (sin cambiar punto de spawn) y hamacas.
 - **Xaero's Minimap** (`26.6.0`) & **Xaero's World Map** (`1.47.0`) — Minimapa y mapa completo del mundo.
 - **Just Enough Items (JEI)** (`15.75.0.244`) — Buscador de recetas e ítems.
@@ -216,8 +217,8 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ## 📝 Historial de versiones (Changelog)
 
 ### `v1.2.2` — 2026-12-26
-- **Monturas, Supervivencia y Social:** añadidos **Icy's Better Horses** (`2.1.8`, con **Patchouli** `1.20.1-85` y **GeckoLib** actualizado a `4.8.6`), **PlayerRevive** (`2.0.31`) y **Emotecraft** (`2.2.7-b.build.50`, con **playerAnimator** `1.0.2-rc1`).
-- **AutoModpack y Controles:** movido **CreativeCore** (`2.12.44`) a `mods/` de servidor + cliente para dar soporte a *PlayerRevive*, y preasignada la rueda de emotes de *Emotecraft* a **`V`** en `defaultoptions/keybindings.txt` (evitando choque con `B` de *Sophisticated Backpacks*).
+- **Monturas, Supervivencia y Social:** añadidos **Icy's Better Horses** (`2.1.8`, con **Patchouli** `1.20.1-85` y **GeckoLib** actualizado a `4.8.6`), **PlayerRevive** (`2.0.31`), **Emotecraft** (`2.2.7-b.build.50`, con **playerAnimator** `1.0.2-rc1`) y **Ping Wheel** (`1.13.1`).
+- **AutoModpack y Controles:** movido **CreativeCore** (`2.12.44`) a `mods/` de servidor + cliente para dar soporte a *PlayerRevive*, preasignada la rueda de emotes de *Emotecraft* a **`V`** (evitando choque con `B` de *Sophisticated Backpacks*) y el ping de *Ping Wheel* a **`Mouse 4`** en `defaultoptions/keybindings.txt`.
 
 ### `v1.2.1` — 2026-12-25
 - **QoL e Inmersión:** añadidos **Traveler's Titles** (`4.0.2`), **Just Enough Effect Descriptions (JEED)** (`2.2.6`), **Chat Heads** (`0.15.7`) y **Pickup Notifier** (`8.0.0`, con **Puzzles Lib** `8.1.36`) *(solo cliente)*, más **Just Enough Breeding (JEB)** (`2.5.0`).

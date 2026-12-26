@@ -42,6 +42,7 @@ Si juegas con cuenta no premium o quieres cambiar de aspecto, escribe en el chat
 | **Proteger chunks y crear equipo** | Abre el mapa (`M`) → botones de **Party / Claims** | **Open Parties and Claims** |
 | **Fotos y música en grupo** | Cámara + rollos de película / instrumentos `.mid` | **Exposure** + **Immersive Melodies** |
 | **Emotes y bailes** | Pulsa **`V`** para abrir la rueda de emotes | **Emotecraft** |
+| **Hacer ping a bloques o enemigos** | Pulsa **Botón lateral del ratón (`Mouse 4`)** | **Ping Wheel** |
 | **Caballos con razas y vínculo** | Inspecciona con montura mejorada y consulta el *Stable Handbook* | **Icy's Better Horses** |
 | **Revivir compañeros caídos** | Mantén clic derecho sobre un compañero desangrándose | **PlayerRevive** |
 
