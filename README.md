@@ -99,6 +99,9 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **L_Ender's Cataclysm** (`3.31`) — Jefes épicos, mazmorras y equipamiento de endgame.
 - **Progressive Bosses** (`4.2.1`) — Escala la dificultad del Wither y del Ender Dragon.
 - **Vic's Point Blank** (`2.2.0`) — Armas de fuego modernas y equipamiento táctico.
+- **Simply Swords** (`1.70.2`) — Amplio arsenal de armas cuerpo a cuerpo (katanas, lanzas, alabardas, dagas y armas únicas con habilidades) sin alterar las mecánicas base de combate.
+- **YDM's Gunblades** (`1.0.1`) — Espadas-pistola (hierro, esmeralda, diamante y netherita) con 6 tipos de munición elemental y explosiva.
+- **Dan's Lightsabers (Star Wars)** (`7.5`) — Forja de sables láser con empuñaduras personalizables, colores RGB libres, desvío de proyectiles y poderes de la Fuerza.
 
 ### 🏘️ Construcción, Colonias y Decoración
 - **MineColonies** (`1.1.842-snapshot`) + **Structurize** (`1.0.766-snapshot`) + **Domum Ornamentum** (`1.0.285-snapshot`) — Crea y gestiona tu propia ciudad con aldeanos trabajadores.
@@ -143,6 +146,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Ore Excavation** (`1.13.170`) — Mina venas enteras de minerales manteniendo una tecla.
 - **Rapid Leaf Decay** (`2.0.3`) — Acelera la desaparición de hojas al talar árboles.
 - **Harvest with Ease** (`9.4.0`) — Cosecha y replanta cultivos con clic derecho.
+- **Easy Anvils** (`8.0.2`) — Elimina el límite de *"Too Expensive!"* en el yunque, evita la penalización exponencial al reparar/renombrar y permite reparar yunques con bloques de hierro.
 - **Jade Addons** (`5.5.1`) — Amplía *Jade* con información para *Create*, *Mekanism*, *AE2* y *Lootr*.
 - **Just Enough Resources (JER)** (`1.4.0.247`) *(solo cliente)* — Muestra alturas de generación de menas y drops en *JEI*.
 - **Just Enough Effect Descriptions (JEED)** (`2.2.6`) *(solo cliente)* — Muestra en *JEI* la descripción y origen de efectos de pociones y comidas.
@@ -179,7 +183,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ## 🔧 Librerías y dependencias
 
 <details>
-<summary>Ver librerías y dependencias (28)</summary>
+<summary>Ver librerías y dependencias (30)</summary>
 
 - Architectury (`9.2.14`)
 - Athena (`3.1.2`)
@@ -193,6 +197,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - CreativeCore (`2.12.44`)
 - Cristel Lib (`1.1.6`)
 - Curios (`5.14.1`)
+- Fzzy Config (`0.7.7`)
 - GeckoLib (`4.8.6`)
 - InsaneLib (`1.15.1`)
 - Kotlin for Forge (`4.13.0`)
@@ -202,10 +207,11 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - Patchouli (`1.20.1-85`)
 - Placebo (`8.6.3`)
 - playerAnimator (`1.0.2-rc1`)
-- Puzzles Lib (`8.1.36`) *(solo cliente)*
+- Puzzles Lib (`8.1.36`)
 - Resourceful Config (`2.1.2`)
 - Resourceful Lib (`2.1.29`)
 - Searchables (`1.0.3`)
+- Simply Tooltips (`0.1.5`) *(solo cliente)*
 - Sophisticated Core (`1.5.50.2543`)
 - Titanium (`3.8.37`)
 - YUNG's API (`4.0.6`)
@@ -215,6 +221,11 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ---
 
 ## 📝 Historial de versiones (Changelog)
+
+### `v1.2.3` — 2026-12-28
+- **Combate y Espacio:** añadidos **Simply Swords** (`1.70.2`, con **Fzzy Config** `0.7.7` y **Simply Tooltips** `0.1.5` solo cliente), **YDM's Gunblades** (`1.0.1`) y **Dan's Lightsabers (Star Wars)** (`7.5`).
+- **Calidad de Vida:** añadido **Easy Anvils** (`8.0.2`, moviendo **Puzzles Lib** `8.1.36` a `/mods/` de servidor + cliente) y aplicada la gamerule `playersSleepingPercentage 50`.
+- **Servidor:** aplicadas optimizaciones de `server.properties` y `DistantHorizons.toml`.
 
 ### `v1.2.2` — 2026-12-26
 - **Monturas, Supervivencia y Social:** añadidos **Icy's Better Horses** (`2.1.8`, con **Patchouli** `1.20.1-85` y **GeckoLib** actualizado a `4.8.6`), **PlayerRevive** (`2.0.31`), **Emotecraft** (`2.2.7-b.build.50`, con **playerAnimator** `1.0.2-rc1`) y **Ping Wheel** (`1.13.1`).
