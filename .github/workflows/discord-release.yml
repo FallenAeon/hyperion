@@ -1,0 +1,66 @@
+name: Notify Discord on Release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to announce (optional)"
+        required: false
+        default: ""
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Discord Release Embed
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag || github.ref_name }}
+          RELEASE_NAME: ${{ github.event.release.name || github.event.release.tag_name || inputs.tag }}
+          RELEASE_URL: ${{ github.event.release.html_url || format('{0}/{1}/releases', github.server_url, github.repository) }}
+          RELEASE_BODY: ${{ github.event.release.body }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, urllib.request
+
+          webhook = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
+          if not webhook:
+              print("DISCORD_WEBHOOK_URL secret is not set; skipping Discord notification.")
+              raise SystemExit(0)
+
+          tag = os.environ.get("RELEASE_TAG", "").strip()
+          name = os.environ.get("RELEASE_NAME", tag).strip()
+          url = os.environ.get("RELEASE_URL", "").strip()
+          body = os.environ.get("RELEASE_BODY", "").strip() or f"Nueva versión **{name}** disponible."
+          if len(body) > 3900:
+              body = body[:3897] + "..."
+
+          payload = {
+              "username": "Hyperion Releases",
+              "embeds": [
+                  {
+                      "title": f"🚀 {name or f'Hyperion {tag}'}",
+                      "url": url,
+                      "description": body,
+                      "color": 0x7C3AED,
+                      "footer": {
+                          "text": "Si ya tienes el modpack, AutoModpack te actualizará automáticamente al entrar."
+                      },
+                  }
+              ],
+          }
+
+          req = urllib.request.Request(
+              webhook,
+              data=json.dumps(payload).encode("utf-8"),
+              method="POST",
+              headers={
+                  "Content-Type": "application/json",
+                  "User-Agent": "Hyperion-Release-Notifier/1.0",
+              },
+          )
+          with urllib.request.urlopen(req, timeout=15) as resp:
+              print("Discord webhook response:", resp.status)
+          EOF
