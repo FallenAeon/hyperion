@@ -19,7 +19,7 @@
 - **Mod Loader:** NeoForge `47.1.106` (compatible con mods de Forge 1.20.1)
 - **Java:** `17`
 - **Shaders incluidos:** `ComplementaryReimagined_r5.10.1` (estándar) y `MakeUp-UltraFast-9.6b` (opción ligera para GPUs modestas)
-- **Resource Packs incluidos (opcionales en `resourcepacks/`):** `Mandala's GUI - Dark mode` (`4.5`), `Icons` (`1.14`) y `Enhanced Boss Bars` (`1.6`)
+- **Resource Packs incluidos (opcionales en `resourcepacks/`):** `Mandala's GUI - Dark mode` (`4.5`), `Icons` (`1.14`), `Enhanced Boss Bars` (`1.6`) y `Fusion Connected Glass` (`1.0.1`)
 
 ---
 
@@ -177,6 +177,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **AmbientSounds 6** (`6.4.1`) *(solo cliente)* — Sonido ambiental dinámico según el bioma, clima y cuevas.
 - **Sound Physics Remastered** (`1.5.1`) *(solo cliente)* — Eco y reverberación realista en cuevas y estructuras.
 - **Seamless Loading Screen** (`2.0.3+1.20.1`) *(solo cliente)* — Transición suave usando una captura de tu última ubicación al entrar al mundo o servidor.
+- **Fusion (Connected Textures)** (`1.3.20`) *(solo cliente)* — Soporte de texturas conectadas para cristales vanilla junto con *Fusion Connected Glass*.
 
 ---
 
@@ -226,6 +227,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Combate y Espacio:** añadidos **Simply Swords** (`1.70.2`, con **Fzzy Config** `0.7.7` y **Simply Tooltips** `0.1.5` solo cliente), **YDM's Gunblades** (`1.0.1`) y **Dan's Lightsabers (Star Wars)** (`7.5`).
 - **Calidad de Vida:** añadido **Easy Anvils** (`8.0.2`, moviendo **Puzzles Lib** `8.1.36` a `/mods/` de servidor + cliente) y aplicada la gamerule `playersSleepingPercentage 50`.
 - **Servidor:** aplicadas optimizaciones de `server.properties` y `DistantHorizons.toml`.
+- **Gráficos y Calidad de Vida (`2026-12-29`):** añadido **Fusion (Connected Textures)** (`1.3.20`, solo cliente) + resource pack **Fusion Connected Glass** (`1.0.1`) auto-activado vía *Open Loader* para cristales conectados; cambiado **Ore Excavation** a `Mode = 0` (tecla configurable en lugar de `Shift`, por defecto `Alt` izquierdo) y activado el chat global de **PlayerRevive** (`bleedingMessageTrackingOnly = false`).
 
 ### `v1.2.2` — 2026-12-26
 - **Monturas, Supervivencia y Social:** añadidos **Icy's Better Horses** (`2.1.8`, con **Patchouli** `1.20.1-85` y **GeckoLib** actualizado a `4.8.6`), **PlayerRevive** (`2.0.31`), **Emotecraft** (`2.2.7-b.build.50`, con **playerAnimator** `1.0.2-rc1`) y **Ping Wheel** (`1.13.1`).
