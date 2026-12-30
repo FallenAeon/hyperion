@@ -23,7 +23,7 @@ jobs:
           RELEASE_BODY: ${{ github.event.release.body }}
         run: |
           python3 - << 'EOF'
-          import json, os, urllib.request
+          import json, os, re, urllib.request
 
           webhook = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
           if not webhook:
@@ -33,7 +33,20 @@ jobs:
           tag = os.environ.get("RELEASE_TAG", "").strip()
           name = os.environ.get("RELEASE_NAME", tag).strip()
           url = os.environ.get("RELEASE_URL", "").strip()
-          body = os.environ.get("RELEASE_BODY", "").strip() or f"Nueva versión **{name}** disponible."
+          raw_body = os.environ.get("RELEASE_BODY", "").strip()
+
+          lines = []
+          for idx, ln in enumerate(raw_body.splitlines()):
+              s = ln.strip()
+              if idx == 0 and s.startswith("#") and (tag in s or (name and name in s)):
+                  continue
+              if s in ("---", "***", "___"):
+                  continue
+              if s.startswith(">") and "AutoModpack" in s:
+                  continue
+              lines.append(ln)
+
+          body = re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip() or f"Nueva versión **{name}** disponible."
           if len(body) > 3900:
               body = body[:3897] + "..."
 
