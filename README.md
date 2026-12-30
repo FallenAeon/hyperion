@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.3)</strong></a> ·
+  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.4)</strong></a> ·
   <a href="GUIDE.md"><strong>📖 Guía para empezar (GUIDE.md)</strong></a>
 </p>
 
@@ -29,13 +29,13 @@
 > **Actualizaciones automáticas:** Desde `v1.1.0`, el paquete incluye **AutoModpack**: al conectarte al servidor se descargan y actualizan los mods automáticamente, así que los jugadores nuevos solo necesitan importar el `.zip` una vez.
 
 ### En Prism Launcher *(Recomendado)*
-1. Descarga `Hyperion-v1.2.3.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+1. Descarga `Hyperion-v1.2.4.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
 2. Abre **Prism Launcher** → **Añadir instancia** → **Importar** y selecciona el `.zip`.
 3. Asigna **6–8 GB de RAM** y asegúrate de tener seleccionado **Java 17** en los ajustes de la instancia.
 4. Inicia el juego y añade la IP del servidor en Multijugador (al conectar, AutoModpack mantendrá actualizados los mods automáticamente).
 
 ### En PolyMC
-1. Descarga `Hyperion-v1.2.3.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
+1. Descarga `Hyperion-v1.2.4.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
 2. Si al abrir aparece una `X` roja en NeoForge: clic derecho en la instancia → **Editar instancia** → **Versión** → **Instalar NeoForge** (`47.1.106`).
 3. En **Ajustes → Java**, selecciona **Java 17** (Temurin 17) y asigna **6–8 GB de RAM**.
 
@@ -147,6 +147,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Rapid Leaf Decay** (`2.0.3`) — Acelera la desaparición de hojas al talar árboles.
 - **Harvest with Ease** (`9.4.0`) — Cosecha y replanta cultivos con clic derecho.
 - **Easy Anvils** (`8.0.2`) — Elimina el límite de *"Too Expensive!"* en el yunque, evita la penalización exponencial al reparar/renombrar y permite reparar yunques con bloques de hierro.
+- **Disenchantment Edit Table** (`1.1.2`) — Mesa para extraer encantamientos individuales de un objeto (p. ej. sacar solo *Reparación* manteniendo el resto intactos).
 - **Jade Addons** (`5.5.1`) — Amplía *Jade* con información para *Create*, *Mekanism*, *AE2* y *Lootr*.
 - **Just Enough Resources (JER)** (`1.4.0.247`) *(solo cliente)* — Muestra alturas de generación de menas y drops en *JEI*.
 - **Just Enough Effect Descriptions (JEED)** (`2.2.6`) *(solo cliente)* — Muestra en *JEI* la descripción y origen de efectos de pociones y comidas.
@@ -159,6 +160,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Skin Restorer** (`2.11.1+1.20-forge`) *(solo servidor)* — Permite cambiar la skin dentro del juego con `/skin set mojang <nick>` o `/skin set web ...` (ideal para clientes no premium).
 - **Open Parties and Claims** (`0.34.1`) — Equipos, protección de chunks y *chunk loading* integrado con *Xaero's World Map*.
 - **Spark** (`1.10.53`) *(solo servidor)* — Perfilador de rendimiento y TPS del servidor.
+- **NerveLink** (`1.0.0`) *(solo servidor)* — Avisos automáticos por webhook de Discord al arrancar y detener/reiniciar el servidor.
 - **Open Loader** (`19.0.5`) *(solo cliente)* — Activa automáticamente los packs de recursos de interfaz para todos los jugadores.
 - **Default Options** (`18.0.5`) *(solo cliente)* — Aplica controles estándar sin choques de teclas al iniciar.
 
@@ -222,6 +224,12 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ---
 
 ## 📝 Historial de versiones (Changelog)
+
+### `v1.2.4` — 2026-12-30
+- **Encantamientos y QoL:** añadido **Disenchantment Edit Table** (`1.1.2`) para extraer encantamientos individuales sin perder el resto.
+- **Fix visual (Sables láser + Complementary):** corregida la interpolación de color por vértice (`glColor` sin `flat` en `shaders/program/gbuffers_textured.glsl` dentro de `ComplementaryReimagined_r5.10.1.zip`), eliminando los cortes triangulares en la luz RGB proyectada por **Dan's Lightsabers** (`7.5`).
+- **Servidor y Discord:** añadido **NerveLink** (`1.0.0`, *solo servidor*) para anunciar automáticamente en Discord los arranques y reinicios del servidor, junto con el workflow de Releases (`discord-release.yml`).
+- **Incluido en el `.zip` base:** incorpora de serie los ajustes aplicados el `2026-12-29` (**Fusion** `1.3.20` + **Fusion Connected Glass** `1.0.1`, **Ore Excavation** con tecla `Alt` izquierdo y chat global de **PlayerRevive**).
 
 ### `v1.2.3` — 2026-12-28
 - **Combate y Espacio:** añadidos **Simply Swords** (`1.70.2`, con **Fzzy Config** `0.7.7` y **Simply Tooltips** `0.1.5` solo cliente), **YDM's Gunblades** (`1.0.1`) y **Dan's Lightsabers (Star Wars)** (`7.5`).
