@@ -29,3 +29,6 @@ desktop.ini
 TODO.md
 WORKFLOW.md
 AGENTS.md
+
+# Builds locales de mods de servidor
+server-mods/*/build/

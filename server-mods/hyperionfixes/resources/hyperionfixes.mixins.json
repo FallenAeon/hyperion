@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.fallenaeon.hyperionfixes.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "GrabAbilityMixin",
+    "HurtingItemMixin",
+    "DamageSourceHelperMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

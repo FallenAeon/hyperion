@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.4)</strong></a> ·
+  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.5)</strong></a> ·
   <a href="GUIDE.md"><strong>📖 Guía para empezar (GUIDE.md)</strong></a>
 </p>
 
@@ -29,13 +29,13 @@
 > **Actualizaciones automáticas:** Desde `v1.1.0`, el paquete incluye **AutoModpack**: al conectarte al servidor se descargan y actualizan los mods automáticamente, así que los jugadores nuevos solo necesitan importar el `.zip` una vez.
 
 ### En Prism Launcher *(Recomendado)*
-1. Descarga `Hyperion-v1.2.4.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+1. Descarga `Hyperion-v1.2.5.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
 2. Abre **Prism Launcher** → **Añadir instancia** → **Importar** y selecciona el `.zip`.
 3. Asigna **6–8 GB de RAM** y asegúrate de tener seleccionado **Java 17** en los ajustes de la instancia.
 4. Inicia el juego y añade la IP del servidor en Multijugador (al conectar, AutoModpack mantendrá actualizados los mods automáticamente).
 
 ### En PolyMC
-1. Descarga `Hyperion-v1.2.4.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
+1. Descarga `Hyperion-v1.2.5.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
 2. Si al abrir aparece una `X` roja en NeoForge: clic derecho en la instancia → **Editar instancia** → **Versión** → **Instalar NeoForge** (`47.1.106`).
 3. En **Ajustes → Java**, selecciona **Java 17** (Temurin 17) y asigna **6–8 GB de RAM**.
 
@@ -91,6 +91,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Structory** (`1.3.5`) + **Structory: Towers** (`1.0.7`) — Ruinas, torres medievales y cabañas de paisaje.
 - **Artifacts** (`9.5.20`) — Reliquias y accesorios con habilidades pasivas para *Curios*.
 - **Waystones** (`14.1.21`) — Obeliscos de teletransporte por el mundo.
+- **Paragliders** (`20.1.3`) — Paravela estilo Zelda para planear desde montañas y aprovechar corrientes térmicas.
 - **Traveler's Titles** (`4.0.2`) *(solo cliente)* — Muestra el nombre del bioma y dimensión al entrar.
 
 ### ⚔️ Mobs, Jefes y Combate
@@ -120,6 +121,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Chipped** (`3.0.7`) — Cientos de variantes decorativas para bloques vanilla.
 - **Exposure** (`1.9.24`) — Cámaras de fotos in-game para revelar y colgar en marcos.
 - **Immersive Melodies** (`0.8.6`) — Instrumentos musicales para tocar juntos en el juego.
+- **Etched** (`3.0.4`) — Tocadiscos, radios, álbumes y discos personalizables para escuchar música juntos en el servidor.
 
 ### 🎒 Utilidad y Calidad de Vida (QoL)
 - **Sophisticated Backpacks** (`3.26.27.2293`) & **Sophisticated Storage** (`1.5.31.2279`) — Mochilas y cofres mejorables con módulos.
@@ -161,6 +163,8 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Open Parties and Claims** (`0.34.1`) — Equipos, protección de chunks y *chunk loading* integrado con *Xaero's World Map*.
 - **Spark** (`1.10.53`) *(solo servidor)* — Perfilador de rendimiento y TPS del servidor.
 - **NerveLink** (`1.0.0`) *(solo servidor)* — Avisos automáticos por webhook de Discord al arrancar y detener/reiniciar el servidor.
+- **Cosmetic Armor Reworked** (`1.20.1-v1a`) — Botón junto a cada pieza de armadura para ocultarla cosméticamente o equipar otra encima.
+- **Hyperion Server Fixes** (`1.0.0`) *(solo servidor)* — Parches de balance solo-servidor (*Force Grab* en monturas/agarre mutuo y guantes de *Artifacts* con *Point Blank*).
 - **Open Loader** (`19.0.5`) *(solo cliente)* — Activa automáticamente los packs de recursos de interfaz para todos los jugadores.
 - **Default Options** (`18.0.5`) *(solo cliente)* — Aplica controles estándar sin choques de teclas al iniciar.
 
@@ -224,6 +228,12 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ---
 
 ## 📝 Historial de versiones (Changelog)
+
+### `v1.2.5` — 2027-01-02
+- **Cosmética y Social:** añadidos **Cosmetic Armor Reworked** (`1.20.1-v1a`) para ocultar piezas de armadura cosméticamente desde el inventario, **Etched** (`3.0.4`) con tocadiscos y discos personalizables, y **Paragliders** (`20.1.3`) para planear desde alturas.
+- **Balance y Fixes (`hyperionfixes 1.0.0`, *solo servidor*):**
+  - Bloqueado *Force Grab* (*Dan's Lightsabers*) cuando vas montado, sobre entidades con jinete o entre dos jugadores que canalizan a la vez.
+  - Evitado que *Fire Gauntlet* y artefactos cuerpo a cuerpo de *Artifacts* se activen con disparos de *Vic's Point Blank*.
 
 ### `v1.2.4` — 2026-12-30
 - **Encantamientos y QoL:** añadido **Disenchantment Edit Table** (`1.1.2`) para extraer encantamientos individuales sin perder el resto.

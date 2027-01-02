@@ -1,0 +1,10 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="hyperionfixes"
+version="1.0.0"
+displayName="Hyperion Server Fixes"
+displayTest="IGNORE_ALL_VERSION"
+description='''Server-side fixes for Force Grab and Artifacts gloves with Point Blank.'''
