@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.5)</strong></a> ·
+  <a href="https://github.com/FallenAeon/hyperion/releases/latest"><strong>📥 Descargar última Release (v1.2.6)</strong></a> ·
   <a href="GUIDE.md"><strong>📖 Guía para empezar (GUIDE.md)</strong></a>
 </p>
 
@@ -29,13 +29,13 @@
 > **Actualizaciones automáticas:** Desde `v1.1.0`, el paquete incluye **AutoModpack**: al conectarte al servidor se descargan y actualizan los mods automáticamente, así que los jugadores nuevos solo necesitan importar el `.zip` una vez.
 
 ### En Prism Launcher *(Recomendado)*
-1. Descarga `Hyperion-v1.2.5.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
+1. Descarga `Hyperion-v1.2.6.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest).
 2. Abre **Prism Launcher** → **Añadir instancia** → **Importar** y selecciona el `.zip`.
 3. Asigna **6–8 GB de RAM** y asegúrate de tener seleccionado **Java 17** en los ajustes de la instancia.
 4. Inicia el juego y añade la IP del servidor en Multijugador (al conectar, AutoModpack mantendrá actualizados los mods automáticamente).
 
 ### En PolyMC
-1. Descarga `Hyperion-v1.2.5.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
+1. Descarga `Hyperion-v1.2.6.zip` desde [Releases](https://github.com/FallenAeon/hyperion/releases/latest) e impórtalo en **PolyMC**.
 2. Si al abrir aparece una `X` roja en NeoForge: clic derecho en la instancia → **Editar instancia** → **Versión** → **Instalar NeoForge** (`47.1.106`).
 3. En **Ajustes → Java**, selecciona **Java 17** (Temurin 17) y asigna **6–8 GB de RAM**.
 
@@ -119,6 +119,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **Supplementaries** (`3.1.45`) — Bloques decorativos y utilidades que encajan con el estilo vanilla.
 - **Farmer's Delight** (`1.3.4`) + **Nether's Delight** (`4.0`) + **Ocean's Delight** (`1.0.2`) — Agricultura ampliada y sistema de cocina avanzada.
 - **Chipped** (`3.0.7`) — Cientos de variantes decorativas para bloques vanilla.
+- **Hyperion Content** (`1.0.0`) — Bloques y recetas propias del modpack (*Bloque de Gunmetal* reversible con *Point Blank*).
 - **Exposure** (`1.9.24`) — Cámaras de fotos in-game para revelar y colgar en marcos.
 - **Immersive Melodies** (`0.8.6`) — Instrumentos musicales para tocar juntos en el juego.
 - **Etched** (`3.0.4`) — Tocadiscos, radios, álbumes y discos personalizables para escuchar música juntos en el servidor.
@@ -165,6 +166,7 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 - **NerveLink** (`1.0.0`) *(solo servidor)* — Avisos automáticos por webhook de Discord al arrancar y detener/reiniciar el servidor.
 - **Cosmetic Armor Reworked** (`1.20.1-v1a`) — Botón junto a cada pieza de armadura para ocultarla cosméticamente o equipar otra encima.
 - **Hyperion Server Fixes** (`1.0.0`) *(solo servidor)* — Parches de balance solo-servidor (*Force Grab* en monturas/agarre mutuo y guantes de *Artifacts* con *Point Blank*).
+- **Torchmaster** (`20.1.9`) — Mega Antorcha para bloquear el spawn de mobs hostiles en un radio grande alrededor de bases y colonias.
 - **Open Loader** (`19.0.5`) *(solo cliente)* — Activa automáticamente los packs de recursos de interfaz para todos los jugadores.
 - **Default Options** (`18.0.5`) *(solo cliente)* — Aplica controles estándar sin choques de teclas al iniciar.
 
@@ -228,6 +230,10 @@ Para que **Distant Horizons** renderice correctamente el terreno lejano junto co
 ---
 
 ## 📝 Historial de versiones (Changelog)
+
+### `v1.2.6` — 2027-01-02
+- **Bases y Construcción:** añadido **Torchmaster** (`20.1.9`, Mega Antorcha anti-spawn) y **Hyperion Content** (`1.0.0`) con el **Bloque de Gunmetal** (`9× gunmetal_ingot ↔ 1× gunmetal_block` con textura metálica oscura).
+- **Balance de *Paragliders*:** limitado a un máximo de **+5 corazones extra** (`maxHeartContainers = 5`, máx. 15 corazones en total), desactivados los *Spirit Orbs* en spawners (`spawnerSpiritOrbDrops = 0`) y los *Heart Containers* en raids (`raidGivesVessel = false`).
 
 ### `v1.2.5` — 2027-01-02
 - **Cosmética y Social:** añadidos **Cosmetic Armor Reworked** (`1.20.1-v1a`) para ocultar piezas de armadura cosméticamente desde el inventario, **Etched** (`3.0.4`) con tocadiscos y discos personalizables, y **Paragliders** (`20.1.3`) para planear desde alturas.

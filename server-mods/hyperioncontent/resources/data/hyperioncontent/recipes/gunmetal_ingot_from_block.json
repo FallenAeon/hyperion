@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "hyperioncontent:gunmetal_block"
+    }
+  ],
+  "result": {
+    "item": "pointblank:gunmetal_ingot",
+    "count": 9
+  }
+}

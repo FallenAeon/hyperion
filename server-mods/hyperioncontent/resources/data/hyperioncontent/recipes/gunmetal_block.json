@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "pointblank:gunmetal_ingot"
+    }
+  },
+  "result": {
+    "item": "hyperioncontent:gunmetal_block"
+  }
+}
